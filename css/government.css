@@ -143,6 +143,82 @@
     line-height: 1.6;
 }
 
+/* Capabilities page — bullet lists inside capability cards */
+.gov-cap-list {
+    list-style: none;
+    padding: 0;
+    margin: 14px 0 0;
+}
+.gov-cap-list li {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.7;
+    padding-left: 22px;
+    position: relative;
+    margin-bottom: 6px;
+}
+.gov-cap-list li::before {
+    content: '\f00c';
+    font-family: 'Font Awesome 6 Free', 'Font Awesome 5 Free';
+    font-weight: 900;
+    color: var(--accent);
+    position: absolute;
+    left: 0;
+    top: 2px;
+    font-size: 12px;
+}
+
+/* Agree on Deliverables block (Capabilities page) */
+.gov-deliver {
+    background: var(--dark-card);
+    border: 1px solid rgba(245, 158, 11, 0.12);
+    border-radius: 14px;
+    padding: 40px;
+    margin-top: 30px;
+}
+.gov-deliver h3 {
+    color: var(--white);
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 22px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.gov-deliver h3 i { color: var(--accent); font-size: 20px; }
+.gov-deliver-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.gov-deliver-grid li {
+    background: var(--dark-lighter);
+    border-radius: 10px;
+    padding: 20px 18px;
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.gov-deliver-grid li i {
+    color: var(--accent);
+    font-size: 22px;
+}
+@media (max-width: 900px) {
+    .gov-deliver { padding: 28px 20px; }
+    .gov-deliver-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+    .gov-deliver-grid { grid-template-columns: 1fr; }
+}
+
 /* Leadership block */
 .gov-lead {
     display: grid;
