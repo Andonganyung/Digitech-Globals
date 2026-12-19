@@ -302,6 +302,35 @@
     padding: 80px 0;
     text-align: center;
 }
+
+/* Note block (Founder Experience page — "New Company" / "Qualifications") */
+.gov-note {
+    background: var(--dark-card);
+    border: 1px solid rgba(245, 158, 11, 0.12);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 32px 36px;
+    margin-bottom: 24px;
+}
+.gov-note h3 {
+    color: var(--white);
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.gov-note h3 i { color: var(--accent); font-size: 18px; }
+.gov-note p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+}
+@media (max-width: 600px) {
+    .gov-note { padding: 24px 22px; }
+}
 .gov-stub .icon {
     width: 80px;
     height: 80px;
