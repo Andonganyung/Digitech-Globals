@@ -297,6 +297,87 @@
 .gov-cta p { color: rgba(255,255,255,0.85); font-size: 1.05rem; margin-bottom: 24px; max-width: 600px; margin-left: auto; margin-right: auto; }
 .gov-cta .gov-hero-cta { justify-content: center; }
 
+/* Contracting Inquiry page */
+.gov-inquiry { padding: 70px 0; }
+.gov-inquiry-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+.gov-inquiry .contact-form {
+    background: var(--dark-card);
+    border: 1px solid rgba(245, 158, 11, 0.12);
+    border-radius: 14px;
+    padding: 36px;
+}
+.gov-inquiry .contact-form h3 { color: var(--white); font-size: 22px; margin-bottom: 8px; }
+.gov-inquiry .contact-form > p { color: var(--text-muted); font-size: 14px; margin-bottom: 24px; }
+.gov-inquiry .form-note {
+    color: var(--text-muted);
+    font-size: 12px;
+    margin-top: 14px;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.gov-inquiry .form-note i { color: var(--accent); margin-top: 2px; }
+.gov-inquiry-side { position: sticky; top: 80px; }
+.gov-inquiry-side .contact-info-card { margin-bottom: 24px; }
+.gov-next {
+    background: var(--dark-card);
+    border: 1px solid rgba(245, 158, 11, 0.12);
+    border-radius: 14px;
+    padding: 30px;
+}
+.gov-next h3 {
+    color: var(--white);
+    font-size: 19px;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.gov-next h3 i { color: var(--accent); }
+.gov-next ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    counter-reset: next;
+}
+.gov-next ol li {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.6;
+    padding-left: 38px;
+    position: relative;
+    margin-bottom: 14px;
+    counter-increment: next;
+}
+.gov-next ol li::before {
+    content: counter(next);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: var(--dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 13px;
+}
+@media (max-width: 900px) {
+    .gov-inquiry-grid { grid-template-columns: 1fr; gap: 28px; }
+    .gov-inquiry-side { position: static; }
+}
+@media (max-width: 600px) {
+    .gov-inquiry .contact-form { padding: 24px 18px; }
+}
+
 /* Stub/placeholder page body */
 .gov-stub {
     padding: 80px 0;
