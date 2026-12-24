@@ -24,3 +24,9 @@ Thumbs.db
 # Logs
 *.log
 logs/
+PROJECT_STATUS.md
+PRIVATE_VERIFICATION_CHECKLIST.md
+DEPLOYMENT_GUIDE.md
+FINAL_ASSESSMENT.md
+tmp/
+government/docs/.droid-backups/

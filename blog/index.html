@@ -3,14 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IT Insights & Tech Tutorials | DigiTech Globals Blog</title>
-    <meta name="description" content="Expert IT insights, tutorials, certification guides, and technology trends. Learn Azure, cybersecurity, cloud computing, and more from DigiTech Globals.">
+    <title>IT Insights & Tech Tutorials | DigiTechGlobals Blog</title>
+    <meta name="description" content="Expert IT insights, tutorials, certification guides, and technology trends. Learn Azure, cybersecurity, cloud computing, and more from DigiTechGlobals.">
     <meta name="keywords" content="IT blog, tech tutorials, Azure guides, cybersecurity tips, IT certifications, cloud computing, technology insights">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/blog.css">
+    <style>
+        .blog-coming { display: inline-block; margin-left: 0.4rem; padding: 0.15rem 0.6rem; border-radius: 999px; background: rgba(230,126,34,0.12); color: #b96a14; font-size: 0.7rem; font-weight: 600; vertical-align: middle; }
+    </style>
     <script src="../js/auth.js"></script>
     
     <!-- Google Analytics -->
@@ -26,7 +29,7 @@
     <nav class="navbar scrolled" id="navbar">
         <div class="container">
             <a href="../index.html" class="logo">
-                <img src="../images/dg-logo.png" alt="DG Logo" class="logo-icon">
+                <img src="../images/dg-logo-128.png" alt="DG Logo" class="logo-icon">
                 <div class="logo-text">
                     <span>DigiTech<strong>Globals</strong></span>
                     <span class="logo-tagline">Engineering the Future of IT</span>
@@ -59,8 +62,11 @@
                     <a href="../government/index.html" class="nav-link">Government Contracting <i class="fas fa-chevron-down"></i></a>
                     <ul class="dropdown-menu">
                         <li><a href="../government/index.html"><i class="fas fa-flag"></i> Overview</a></li>
+                        <li><a href="../government/contracting-profile.html"><i class="fas fa-id-card"></i> Contracting Profile</a></li>
                         <li><a href="../government/capabilities.html"><i class="fas fa-tools"></i> Capabilities</a></li>
+                        <li><a href="../government/security-compliance.html"><i class="fas fa-shield-alt"></i> Security &amp; Compliance</a></li>
                         <li><a href="../government/founder-experience.html"><i class="fas fa-user-tie"></i> Founder Experience</a></li>
+                        <li><a href="../government/capability-statement.html"><i class="fas fa-file-alt"></i> Capability Statement</a></li>
                         <li><a href="../government/contracting-inquiry.html"><i class="fas fa-envelope"></i> Contracting Inquiry</a></li>
                     </ul>
                 </li>
@@ -79,6 +85,7 @@
             <button class="mobile-toggle" id="mobileToggle"><span></span><span></span><span></span></button>
         </div>
     </nav>
+    <main>
 
     <section class="blog-hero">
         <div class="container">
@@ -107,7 +114,7 @@
                 <!-- Featured Post -->
                 <article class="blog-card featured" data-category="azure">
                     <div class="blog-image">
-                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80" alt="Azure Cloud">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80" alt="Azure Cloud" loading="lazy" decoding="async">
                         <span class="blog-badge featured">Featured</span>
                         <span class="blog-category">Azure & Cloud</span>
                     </div>
@@ -131,7 +138,7 @@
                 <!-- Regular Posts -->
                 <article class="blog-card" data-category="security">
                     <div class="blog-image">
-                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80" alt="Cybersecurity">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80" alt="Cybersecurity" loading="lazy" decoding="async">
                         <span class="blog-category">Cybersecurity</span>
                     </div>
                     <div class="blog-content-card">
@@ -139,21 +146,21 @@
                             <span><i class="fas fa-calendar"></i> March 12, 2026</span>
                             <span><i class="fas fa-clock"></i> 8 min read</span>
                         </div>
-                        <h3><a href="zero-trust-security-implementation-guide.html">Zero Trust Security: Implementation Guide for Modern Organizations</a></h3>
+                        <h3>Zero Trust Security: Implementation Guide for Modern Organizations <span class="blog-coming">Coming soon</span></h3>
                         <p>Learn how to implement Zero Trust architecture in your organization. Step-by-step guide covering identity verification, micro-segmentation, and continuous monitoring.</p>
                         <div class="blog-footer">
                             <div class="blog-author">
                                 <i class="fas fa-user-circle"></i>
                                 <span>DigiTech Team</span>
                             </div>
-                            <a href="zero-trust-security-implementation-guide.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            <span class="read-more" style="opacity:0.6">Coming soon</span>
                         </div>
                     </div>
                 </article>
 
                 <article class="blog-card" data-category="automation">
                     <div class="blog-image">
-                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&q=80" alt="PowerShell Automation">
+                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&q=80" alt="PowerShell Automation" loading="lazy" decoding="async">
                         <span class="blog-badge new">New</span>
                         <span class="blog-category">Automation</span>
                     </div>
@@ -176,7 +183,7 @@
 
                 <article class="blog-card" data-category="certifications">
                     <div class="blog-image">
-                        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800&q=80" alt="IT Certifications">
+                        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800&q=80" alt="IT Certifications" loading="lazy" decoding="async">
                         <span class="blog-badge new">New</span>
                         <span class="blog-category">Certifications</span>
                     </div>
@@ -185,21 +192,21 @@
                             <span><i class="fas fa-calendar"></i> March 8, 2026</span>
                             <span><i class="fas fa-clock"></i> 15 min read</span>
                         </div>
-                        <h3><a href="highest-paying-it-certifications-2026.html">Top 15 Highest-Paying IT Certifications in 2026 (With Salary Data)</a></h3>
-                        <p>Which certifications deliver the best ROI? We analyzed salary data from 50,000+ IT professionals to identify certifications that command $100K+ salaries.</p>
+                        <h3>Top 15 Highest-Paying IT Certifications in 2026 (With Salary Data) <span class="blog-coming">Coming soon</span></h3>
+                        <p>Which certifications deliver the best ROI? We break down salary data to identify certifications that command top salaries.</p>
                         <div class="blog-footer">
                             <div class="blog-author">
                                 <i class="fas fa-user-circle"></i>
                                 <span>DigiTech Team</span>
                             </div>
-                            <a href="highest-paying-it-certifications-2026.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            <span class="read-more" style="opacity:0.6">Coming soon</span>
                         </div>
                     </div>
                 </article>
 
                 <article class="blog-card" data-category="career">
                     <div class="blog-image">
-                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80" alt="IT Career">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80" alt="IT Career" loading="lazy" decoding="async">
                         <span class="blog-category">Career Tips</span>
                     </div>
                     <div class="blog-content-card">
@@ -207,21 +214,21 @@
                             <span><i class="fas fa-calendar"></i> March 5, 2026</span>
                             <span><i class="fas fa-clock"></i> 7 min read</span>
                         </div>
-                        <h3><a href="it-career-transition-guide-2026.html">How to Transition into IT in 2026: A Complete Career Change Guide</a></h3>
+                        <h3>How to Transition into IT in 2026: A Complete Career Change Guide <span class="blog-coming">Coming soon</span></h3>
                         <p>Ready to break into IT with no experience? This guide covers entry-level roles, required skills, recommended certifications, and realistic timelines for career switchers.</p>
                         <div class="blog-footer">
                             <div class="blog-author">
                                 <i class="fas fa-user-circle"></i>
                                 <span>Fedelis Andonganyung</span>
                             </div>
-                            <a href="it-career-transition-guide-2026.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            <span class="read-more" style="opacity:0.6">Coming soon</span>
                         </div>
                     </div>
                 </article>
 
                 <article class="blog-card" data-category="tutorials">
                     <div class="blog-image">
-                        <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&q=80" alt="Kubernetes Tutorial">
+                        <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&q=80" alt="Kubernetes Tutorial" loading="lazy" decoding="async">
                         <span class="blog-category">Tutorials</span>
                     </div>
                     <div class="blog-content-card">
@@ -229,14 +236,14 @@
                             <span><i class="fas fa-calendar"></i> March 3, 2026</span>
                             <span><i class="fas fa-clock"></i> 20 min read</span>
                         </div>
-                        <h3><a href="kubernetes-beginners-tutorial-2026.html">Kubernetes for Beginners: Deploy Your First Application in 30 Minutes</a></h3>
+                        <h3>Kubernetes for Beginners: Deploy Your First Application in 30 Minutes <span class="blog-coming">Coming soon</span></h3>
                         <p>Hands-on tutorial covering Kubernetes basics, container orchestration, and deploying your first app. Includes step-by-step commands and troubleshooting tips.</p>
                         <div class="blog-footer">
                             <div class="blog-author">
                                 <i class="fas fa-user-circle"></i>
                                 <span>DigiTech Team</span>
                             </div>
-                            <a href="kubernetes-beginners-tutorial-2026.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            <span class="read-more" style="opacity:0.6">Coming soon</span>
                         </div>
                     </div>
                 </article>
@@ -268,6 +275,7 @@
         </div>
     </section>
 
+    </main>
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -277,12 +285,12 @@
                 </div>
                 <div class="footer-links"><h4>Quick Links</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../about.html">About Us</a></li><li><a href="../services.html">Services</a></li><li><a href="index.html">Blog</a></li></ul></div>
                 <div class="footer-links"><h4>Academy</h4><ul><li><a href="../academy/courses.html">All Courses</a></li><li><a href="../academy/plans.html">Plans</a></li><li><a href="../academy/dashboard.html">Dashboard</a></li></ul></div>
-                <div class="footer-contact"><h4>Contact</h4><ul><li><i class="fas fa-phone"></i> <a href="tel:+12407913784">+1 240 791 3784</a></li><li><i class="fas fa-envelope"></i> <a href="mailto:info@digitechglobals.com">info@digitechglobals.com</a></li><li><i class="fas fa-map-marker-alt"></i> <span>Maryland, USA</span></li></ul></div>
+                <div class="footer-contact"><h4>Contact</h4><ul><li><i class="fas fa-phone"></i> <a href="tel:+12407913784">+1 (240) 791-3784</a></li><li><i class="fas fa-envelope"></i> <a href="mailto:info@digitechglobals.com">info@digitechglobals.com</a></li><li><i class="fas fa-map-marker-alt"></i> <span>Maryland, USA</span></li></ul></div>
             </div>
-            <div class="footer-bottom"><p>&copy; 2026 DigiTech Globals. All Rights Reserved. | Designed by <strong>Fedelis Andonganyung</strong></p></div>
+            <div class="footer-bottom"><p>&copy; 2026 DigiTechGlobals. All Rights Reserved. | Designed by <strong>Fedelis Andonganyung</strong></p></div>
         </div>
     </footer>
-    <a href="#" class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+    <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
     <script src="../js/main.js"></script>
     <script src="../js/blog.js"></script>
 </body>

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
     <meta name="theme-color" content="#0A2540">
-    <title>Contracting Inquiry | Government Contracting | DigiTech Globals</title>
+    <title>Contracting Inquiry | Government Contracting | DigiTechGlobals</title>
     <meta name="description" content="Share a brief scope with DigiTechGlobals so we can assess technical fit, schedule, and delivery needs for government contracting opportunities.">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌐</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,7 +18,7 @@
     <nav class="navbar scrolled" id="navbar">
         <div class="container">
             <a href="../index.html" class="logo">
-                <img src="../images/dg-logo.png" alt="DG Logo" class="logo-icon">
+                <img src="../images/dg-logo-128.png" alt="DG Logo" class="logo-icon">
                 <div class="logo-text">
                     <span>DigiTech<strong>Globals</strong></span>
                     <span class="logo-tagline">Engineering the Future of IT</span>
@@ -51,8 +51,11 @@
                     <a href="index.html" class="nav-link active">Government Contracting <i class="fas fa-chevron-down"></i></a>
                     <ul class="dropdown-menu">
                         <li><a href="index.html"><i class="fas fa-flag"></i> Overview</a></li>
+                        <li><a href="contracting-profile.html"><i class="fas fa-id-card"></i> Contracting Profile</a></li>
                         <li><a href="capabilities.html"><i class="fas fa-tools"></i> Capabilities</a></li>
+                        <li><a href="security-compliance.html"><i class="fas fa-shield-alt"></i> Security &amp; Compliance</a></li>
                         <li><a href="founder-experience.html"><i class="fas fa-user-tie"></i> Founder Experience</a></li>
+                        <li><a href="capability-statement.html"><i class="fas fa-file-alt"></i> Capability Statement</a></li>
                         <li><a href="contracting-inquiry.html"><i class="fas fa-envelope"></i> Contracting Inquiry</a></li>
                     </ul>
                 </li>
@@ -76,12 +79,55 @@
             </button>
         </div>
     </nav>
+    <main>
     <!-- Hero -->
     <section class="gov-hero">
         <div class="container">
             <span class="gov-hero-eyebrow"><i class="fas fa-envelope"></i> Contracting Inquiry</span>
             <h1>Let's Discuss Your <span>Requirement</span></h1>
             <p class="gov-hero-sub">For government agencies, prime contractors, and teaming partners. Share a brief scope so we can assess technical fit, schedule, and delivery needs.</p>
+        </div>
+    </section>
+
+    <!-- Teaming and subcontracting -->
+    <section class="gov-section gov-section-alt">
+        <div class="container">
+            <div class="gov-section-header">
+                <h2>Teaming and Subcontracting</h2>
+                <p>How DigiTechGlobals engages with primes, agencies, and partners.</p>
+            </div>
+            <div class="gov-cap-grid">
+                <div class="gov-cap-card">
+                    <div class="icon"><i class="fas fa-handshake"></i></div>
+                    <h3>Prime Contractor Partnerships</h3>
+                    <p>Team with primes needing hands-on Microsoft-stack delivery: M365, Intune, Windows Server, and endpoint work as a subcontractor or teaming member.</p>
+                </div>
+                <div class="gov-cap-card">
+                    <div class="icon"><i class="fas fa-layer-group"></i></div>
+                    <h3>Subcontracting Opportunities</h3>
+                    <p>Take on defined scopes within larger contracts: administration, deployment, support, and documentation tasks with agreed deliverables.</p>
+                </div>
+                <div class="gov-cap-card">
+                    <div class="icon"><i class="fas fa-tools"></i></div>
+                    <h3>Technical Engineering Support</h3>
+                    <p>Systems engineering support for infrastructure, identity, endpoint, and automation work, staffed with direct senior technical involvement.</p>
+                </div>
+                <div class="gov-cap-card">
+                    <div class="icon"><i class="fas fa-project-diagram"></i></div>
+                    <h3>Project-Based IT Services</h3>
+                    <p>Fixed-scope projects: migrations, configurations, assessments, and deployments with agreed milestones and acceptance criteria.</p>
+                </div>
+                <div class="gov-cap-card">
+                    <div class="icon"><i class="fas fa-headset"></i></div>
+                    <h3>Managed IT Support</h3>
+                    <p>Ongoing support where capacity permits. Scope, coverage, and capacity are confirmed per engagement before commitment.</p>
+                </div>
+                <div class="gov-cap-card">
+                    <div class="icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Professional Training</h3>
+                    <p>Workforce IT training through DigiTech Academy, delivered alongside or independent of service engagements.</p>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -94,26 +140,40 @@
                     <h3>Contact DigiTechGlobals</h3>
                     <p>Fields marked * are required.</p>
 
-                    <!-- Formspree subject routing -->
+                    <!-- Formspree subject routing + spam honeypot -->
                     <input type="hidden" name="_subject" value="New Government Contracting Inquiry">
                     <input type="hidden" name="source" value="Government Contracting Inquiry Page">
+                    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;height:0;width:0;">
 
                     <div class="form-row">
                         <div class="form-group">
-                            <label for="fullName">Full name *</label>
-                            <input type="text" id="fullName" name="name" placeholder="Full name" required>
+                            <label for="fullName">Contact person (full name) *</label>
+                            <input type="text" id="fullName" name="name" placeholder="Full name" required maxlength="100" autocomplete="name">
                         </div>
                         <div class="form-group">
-                            <label for="organization">Organization *</label>
-                            <input type="text" id="organization" name="organization" placeholder="Organization" required>
+                            <label for="organization">Agency or organization name *</label>
+                            <input type="text" id="organization" name="organization" placeholder="Agency, prime, or company" required maxlength="150" autocomplete="organization">
                         </div>
                     </div>
 
                     <div class="form-row">
                         <div class="form-group">
                             <label for="email">Business email *</label>
-                            <input type="email" id="email" name="email" placeholder="business@example.com" required>
+                            <input type="email" id="email" name="email" placeholder="business@example.com" required maxlength="150" autocomplete="email">
                         </div>
+                        <div class="form-group">
+                            <label for="orgClass">Classification *</label>
+                            <select id="orgClass" name="classification" required>
+                                <option value="" disabled selected>Select one</option>
+                                <option value="Government agency">Government agency</option>
+                                <option value="Prime contractor">Prime contractor</option>
+                                <option value="Subcontractor / partner">Subcontractor / partner</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
                         <div class="form-group">
                             <label for="inquiryType">Inquiry type *</label>
                             <select id="inquiryType" name="inquiry_type" required>
@@ -124,38 +184,45 @@
                                 <option value="Capability statement">Capability statement</option>
                             </select>
                         </div>
+                        <div class="form-group">
+                            <label for="servicesRequired">Service requirement *</label>
+                            <input type="text" id="servicesRequired" name="services_required" placeholder="Services required" required maxlength="200">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="timeline">Expected timeline *</label>
+                            <select id="timeline" name="expected_timeline" required>
+                                <option value="" disabled selected>Select expected timeline</option>
+                                <option value="Immediate (within 30 days)">Immediate (within 30 days)</option>
+                                <option value="1-3 months">1-3 months</option>
+                                <option value="3-6 months">3-6 months</option>
+                                <option value="6+ months">6+ months</option>
+                                <option value="To be determined">To be determined</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="placeOfPerformance">Place of performance *</label>
+                            <input type="text" id="placeOfPerformance" name="place_of_performance" placeholder="City, state or 'Remote'" required maxlength="150">
+                        </div>
                     </div>
 
                     <div class="form-row">
                         <div class="form-group">
                             <label for="opportunityRef">Opportunity reference (optional)</label>
-                            <input type="text" id="opportunityRef" name="opportunity_reference" placeholder="Solicitation / RFP # (optional)">
-                        </div>
-                        <div class="form-group">
-                            <label for="servicesRequired">Services required *</label>
-                            <input type="text" id="servicesRequired" name="services_required" placeholder="Services required" required>
-                        </div>
-                    </div>
-
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="startDate">Anticipated start date *</label>
-                            <input type="date" id="startDate" name="start_date" placeholder="mm/dd/yyyy" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="placeOfPerformance">Place of performance *</label>
-                            <input type="text" id="placeOfPerformance" name="place_of_performance" placeholder="Place of performance" required>
+                            <input type="text" id="opportunityRef" name="opportunity_reference" placeholder="Solicitation / RFP # (optional)" maxlength="100">
                         </div>
                     </div>
 
                     <div class="form-group">
                         <label for="requirementSummary">Requirement summary *</label>
-                        <textarea id="requirementSummary" name="requirement_summary" rows="5" placeholder="Brief scope of the requirement" required></textarea>
+                        <textarea id="requirementSummary" name="requirement_summary" rows="5" placeholder="Brief scope of the requirement" required maxlength="3000"></textarea>
                     </div>
 
                     <button type="submit" class="btn btn-primary btn-block">Send Inquiry</button>
 
-                    <p class="form-note"><i class="fas fa-shield-alt"></i> Keep passwords, sensitive system details, and restricted documents out of the inquiry.</p>
+                    <p class="form-note"><i class="fas fa-shield-alt"></i> Submissions are sent over an encrypted connection. Keep passwords, sensitive system details, classified or controlled information, and restricted documents out of the inquiry.</p>
                 </form>
 
                 <!-- Side panel: contact + What Happens Next -->
@@ -201,6 +268,7 @@
         </div>
     </section>
 
+    </main>
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -220,8 +288,11 @@
                     <h4>Government</h4>
                     <ul>
                         <li><a href="index.html">Overview</a></li>
+                        <li><a href="contracting-profile.html">Contracting Profile</a></li>
                         <li><a href="capabilities.html">Capabilities</a></li>
+                        <li><a href="security-compliance.html">Security &amp; Compliance</a></li>
                         <li><a href="founder-experience.html">Founder Experience</a></li>
+                        <li><a href="capability-statement.html">Capability Statement</a></li>
                         <li><a href="contracting-inquiry.html">Contracting Inquiry</a></li>
                     </ul>
                 </div>
@@ -235,12 +306,12 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 DigiTech Globals. All Rights Reserved. | Designed by <strong>Fedelis Andonganyung</strong></p>
+                <p>&copy; 2025 DigiTechGlobals. All Rights Reserved. | Designed by <strong>Fedelis Andonganyung</strong></p>
             </div>
         </div>
     </footer>
 
-    <a href="#" class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+    <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
     <script src="../js/main.js"></script>
 </body>
 </html>

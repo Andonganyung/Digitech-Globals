@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
     <meta name="theme-color" content="#0A2540">
-    <title>Capabilities | Government Contracting | DigiTech Globals</title>
+    <title>Capabilities | Government Contracting | DigiTechGlobals</title>
     <meta name="description" content="Technical capabilities and service scoping for government contracting opportunities with DigiTechGlobals.">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌐</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,12 +13,28 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/government.css">
+    <style>
+        .gov-svc-card { text-align: left; padding: 1.75rem; }
+        .gov-svc-card .icon { margin-bottom: 0.75rem; }
+        .gov-svc-card h3 { font-size: 1.05rem; margin-bottom: 0.5rem; }
+        .gov-svc-card .gov-svc-block { margin-top: 1rem; }
+        .gov-svc-card h4 { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: #3d4a5a; margin-bottom: 0.4rem; }
+        .gov-svc-card ul { margin: 0; padding-left: 1.1rem; }
+        .gov-svc-card li { font-size: 0.88rem; color: #3d4a5a; margin-bottom: 0.25rem; }
+        .gov-svc-card p { font-size: 0.88rem; color: #3d4a5a; }
+        .gov-badge-verified { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 999px; background: rgba(34,139,34,0.12); color: #145214; font-size: 0.7rem; font-weight: 600; vertical-align: middle; margin-left: 0.4rem; }
+        .gov-badge-developing { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 999px; background: rgba(230,126,34,0.12); color: #7d4a0c; font-size: 0.7rem; font-weight: 600; vertical-align: middle; margin-left: 0.4rem; }
+        .gov-svc-dev { border-left: 3px solid rgba(230,126,34,0.4); padding-left: 0.75rem; }
+        .gov-legend { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; margin-top: 0.5rem; font-size: 0.85rem; color: #3d4a5a; }
+        .gov-scope-note { font-size: 0.9rem; color: #3d4a5a; background: rgba(10,37,64,0.04); border-radius: 10px; padding: 1rem 1.25rem; margin: 1.5rem 0 0; }
+        @media (max-width: 768px) { .gov-svc-card { padding: 1.25rem; } }
+    </style>
 </head>
 <body>
     <nav class="navbar scrolled" id="navbar">
         <div class="container">
             <a href="../index.html" class="logo">
-                <img src="../images/dg-logo.png" alt="DG Logo" class="logo-icon">
+                <img src="../images/dg-logo-128.png" alt="DG Logo" class="logo-icon">
                 <div class="logo-text">
                     <span>DigiTech<strong>Globals</strong></span>
                     <span class="logo-tagline">Engineering the Future of IT</span>
@@ -51,8 +67,11 @@
                     <a href="index.html" class="nav-link active">Government Contracting <i class="fas fa-chevron-down"></i></a>
                     <ul class="dropdown-menu">
                         <li><a href="index.html"><i class="fas fa-flag"></i> Overview</a></li>
+                        <li><a href="contracting-profile.html"><i class="fas fa-id-card"></i> Contracting Profile</a></li>
                         <li><a href="capabilities.html"><i class="fas fa-tools"></i> Capabilities</a></li>
+                        <li><a href="security-compliance.html"><i class="fas fa-shield-alt"></i> Security &amp; Compliance</a></li>
                         <li><a href="founder-experience.html"><i class="fas fa-user-tie"></i> Founder Experience</a></li>
+                        <li><a href="capability-statement.html"><i class="fas fa-file-alt"></i> Capability Statement</a></li>
                         <li><a href="contracting-inquiry.html"><i class="fas fa-envelope"></i> Contracting Inquiry</a></li>
                     </ul>
                 </li>
@@ -76,12 +95,13 @@
             </button>
         </div>
     </nav>
+    <main>
     <!-- Hero -->
     <section class="gov-hero">
         <div class="container">
             <span class="gov-hero-eyebrow"><i class="fas fa-tools"></i> Technical Capabilities</span>
-            <h1>Define the scope. <span>Build a practical delivery plan.</span></h1>
-            <p class="gov-hero-sub">Services are scoped to each opportunity, including staffing, schedule, and support expectations.</p>
+            <h1>Ten service categories. <span>Scoped to the mission.</span></h1>
+            <p class="gov-hero-sub">Confirmed technical capabilities with explicit deliverables. Verified delivery capability is distinguished from developing services.</p>
         </div>
     </section>
 
@@ -90,50 +110,330 @@
         <div class="container">
             <div class="gov-section-header">
                 <h2>What We Deliver</h2>
-                <p>Practical IT capabilities, scoped to each opportunity.</p>
+                <p>Service categories, scoped to each opportunity with explicit assumptions.</p>
+                <div class="gov-legend">
+                    <span><span class="gov-badge-verified">Verified</span>&nbsp; Documented, delivery-ready capability</span>
+                    <span><span class="gov-badge-developing">Developing</span>&nbsp; Partial capability; remaining scope agreed per engagement</span>
+                </div>
             </div>
             <div class="gov-cap-grid">
-                <div class="gov-cap-card">
-                    <div class="icon"><i class="fas fa-headset"></i></div>
-                    <h3>IT Support &amp; Systems Engineering</h3>
-                    <ul class="gov-cap-list">
-                        <li>Windows Server administration</li>
-                        <li>Active Directory and DNS/DHCP</li>
-                        <li>Desktop troubleshooting</li>
-                        <li>Technical documentation</li>
-                    </ul>
+
+                <div class="gov-cap-card gov-svc-card">
+                    <div class="icon"><i class="fas fa-server"></i></div>
+                    <h3>1. IT Infrastructure and Systems Engineering <span class="gov-badge-verified">Verified</span></h3>
+                    <div class="gov-svc-block">
+                        <h4>Technical capabilities</h4>
+                        <ul>
+                            <li>Windows Server deployment and administration</li>
+                            <li>Active Directory domain services</li>
+                            <li>DNS and DHCP configuration</li>
+                            <li>Environment assessments and systems documentation</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Mission value</h4>
+                        <p>Stable, documented core infrastructure that reduces downtime and supports audit readiness.</p>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Typical deliverables</h4>
+                        <ul>
+                            <li>Server configuration records</li>
+                            <li>Environment assessment reports</li>
+                            <li>AD and network documentation</li>
+                            <li>Operational runbooks</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Technologies supported</h4>
+                        <p>Windows Server, Active Directory, DNS, DHCP</p>
+                    </div>
                 </div>
-                <div class="gov-cap-card">
+
+                <div class="gov-cap-card gov-svc-card">
                     <div class="icon"><i class="fab fa-microsoft"></i></div>
-                    <h3>Microsoft 365 &amp; Cloud</h3>
-                    <ul class="gov-cap-list">
-                        <li>Exchange Online administration</li>
-                        <li>Teams and SharePoint support</li>
-                        <li>Migration planning</li>
-                        <li>Identity configuration</li>
-                    </ul>
+                    <h3>2. Microsoft 365 and Cloud Services <span class="gov-badge-verified">Verified</span></h3>
+                    <div class="gov-svc-block">
+                        <h4>Technical capabilities</h4>
+                        <ul>
+                            <li>Microsoft 365 tenant administration</li>
+                            <li>Exchange Online, Teams, and SharePoint support</li>
+                            <li>Mailbox and collaboration site configuration</li>
+                            <li>Migration planning and execution support</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Mission value</h4>
+                        <p>Dependable email and collaboration services under controlled, documented administration.</p>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Typical deliverables</h4>
+                        <ul>
+                            <li>Tenant configuration documentation</li>
+                            <li>Administrator procedures</li>
+                            <li>Migration plans and cutover checklists</li>
+                            <li>Support handover notes</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Technologies supported</h4>
+                        <p>Microsoft 365, Exchange Online, Teams, SharePoint</p>
+                    </div>
                 </div>
-                <div class="gov-cap-card">
+
+                <div class="gov-cap-card gov-svc-card">
                     <div class="icon"><i class="fas fa-laptop-code"></i></div>
-                    <h3>Endpoint Management</h3>
-                    <ul class="gov-cap-list">
-                        <li>Intune configuration</li>
-                        <li>Device provisioning</li>
-                        <li>Application deployment</li>
-                        <li>Patch and inventory reporting</li>
-                    </ul>
+                    <h3>3. Endpoint Management and Deployment <span class="gov-badge-verified">Verified</span></h3>
+                    <div class="gov-svc-block">
+                        <h4>Technical capabilities</h4>
+                        <ul>
+                            <li>Microsoft Intune configuration</li>
+                            <li>Device provisioning and enrollment</li>
+                            <li>Application deployment</li>
+                            <li>Patch and inventory reporting</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Mission value</h4>
+                        <p>Consistent, trackable device fleets with known compliance status.</p>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Typical deliverables</h4>
+                        <ul>
+                            <li>Enrollment and configuration baselines</li>
+                            <li>Deployment records</li>
+                            <li>Patch and compliance reports</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Technologies supported</h4>
+                        <p>Microsoft Intune, Windows 10/11</p>
+                    </div>
                 </div>
-                <div class="gov-cap-card">
+
+                <div class="gov-cap-card gov-svc-card">
+                    <div class="icon"><i class="fas fa-key"></i></div>
+                    <h3>4. Identity and Access Management <span class="gov-badge-verified">Verified</span></h3>
+                    <div class="gov-svc-block">
+                        <h4>Technical capabilities</h4>
+                        <ul>
+                            <li>User and group lifecycle management</li>
+                            <li>Role-based access control configuration</li>
+                            <li>MFA and conditional access policies</li>
+                            <li>Group Policy design and maintenance</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Mission value</h4>
+                        <p>Least-privilege access that supports zero-trust objectives and audit requirements.</p>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Typical deliverables</h4>
+                        <ul>
+                            <li>Access models and role definitions</li>
+                            <li>Policy documentation</li>
+                            <li>Audit-ready access reports</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Technologies supported</h4>
+                        <p>Active Directory, Microsoft Entra ID, Group Policy</p>
+                    </div>
+                </div>
+
+                <div class="gov-cap-card gov-svc-card">
                     <div class="icon"><i class="fas fa-network-wired"></i></div>
-                    <h3>Infrastructure</h3>
-                    <ul class="gov-cap-list">
-                        <li>Network troubleshooting</li>
-                        <li>Virtualization support</li>
-                        <li>Infrastructure assessments</li>
-                        <li>Configuration documentation</li>
-                    </ul>
+                    <h3>5. Network Infrastructure Support <span class="gov-badge-verified">Verified</span></h3>
+                    <div class="gov-svc-block">
+                        <h4>Technical capabilities</h4>
+                        <ul>
+                            <li>Network troubleshooting and diagnostics</li>
+                            <li>Switching and wireless configuration support</li>
+                            <li>Connectivity documentation</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Mission value</h4>
+                        <p>Dependable LAN and wireless connectivity for daily mission operations.</p>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Typical deliverables</h4>
+                        <ul>
+                            <li>Network diagrams</li>
+                            <li>Configuration records</li>
+                            <li>Issue and resolution reports</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Technologies supported</h4>
+                        <p>Common enterprise routing, switching, and wireless platforms</p>
+                    </div>
                 </div>
+
+                <div class="gov-cap-card gov-svc-card">
+                    <div class="icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>6. Cybersecurity and Security Operations Support <span class="gov-badge-developing">Developing</span></h3>
+                    <div class="gov-svc-block">
+                        <h4>Technical capabilities (verified components)</h4>
+                        <ul>
+                            <li>Endpoint hardening baselines</li>
+                            <li>Patch and update management</li>
+                            <li>MFA and conditional access policy configuration</li>
+                            <li>Security-focused documentation</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Mission value</h4>
+                        <p>Reduced exposure on identity and endpoint attack paths.</p>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Typical deliverables</h4>
+                        <ul>
+                            <li>Hardening checklists</li>
+                            <li>Policy configuration records</li>
+                            <li>Patch status reports</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Technologies supported</h4>
+                        <p>Intune, Entra ID, Windows security features</p>
+                    </div>
+                    <div class="gov-svc-block gov-svc-dev">
+                        <h4>Developing services (not yet delivered)</h4>
+                        <ul>
+                            <li>Continuous security monitoring</li>
+                            <li>Incident response support</li>
+                            <li>Vulnerability management programs</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="gov-cap-card gov-svc-card">
+                    <div class="icon"><i class="fas fa-cubes"></i></div>
+                    <h3>7. Virtualization and Disaster Recovery Support <span class="gov-badge-developing">Developing</span></h3>
+                    <div class="gov-svc-block">
+                        <h4>Technical capabilities (verified components)</h4>
+                        <ul>
+                            <li>Virtualization platform support</li>
+                            <li>Virtual machine provisioning</li>
+                            <li>Host configuration support</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Mission value</h4>
+                        <p>Efficient resource use and flexible capacity for workloads.</p>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Typical deliverables</h4>
+                        <ul>
+                            <li>VM inventory records</li>
+                            <li>Configuration documentation</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Technologies supported</h4>
+                        <p>Microsoft Hyper-V, VMware platforms (support-level tasks)</p>
+                    </div>
+                    <div class="gov-svc-block gov-svc-dev">
+                        <h4>Developing services (not yet delivered)</h4>
+                        <ul>
+                            <li>Disaster recovery planning</li>
+                            <li>Backup strategy design</li>
+                            <li>Failover testing</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="gov-cap-card gov-svc-card">
+                    <div class="icon"><i class="fas fa-terminal"></i></div>
+                    <h3>8. PowerShell and IT Automation <span class="gov-badge-verified">Verified</span></h3>
+                    <div class="gov-svc-block">
+                        <h4>Technical capabilities</h4>
+                        <ul>
+                            <li>PowerShell script development</li>
+                            <li>Recurring task and report automation</li>
+                            <li>Bulk administration across AD and Intune</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Mission value</h4>
+                        <p>Repeatable operations with fewer manual errors and faster turnaround.</p>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Typical deliverables</h4>
+                        <ul>
+                            <li>Documented scripts</li>
+                            <li>Automation runbooks</li>
+                            <li>Usage guides</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Technologies supported</h4>
+                        <p>PowerShell, Windows, Microsoft 365 and Intune admin surfaces</p>
+                    </div>
+                </div>
+
+                <div class="gov-cap-card gov-svc-card">
+                    <div class="icon"><i class="fas fa-headset"></i></div>
+                    <h3>9. Help Desk and Desktop Engineering <span class="gov-badge-verified">Verified</span></h3>
+                    <div class="gov-svc-block">
+                        <h4>Technical capabilities</h4>
+                        <ul>
+                            <li>Tier 1 and tier 2 user support</li>
+                            <li>Remote troubleshooting</li>
+                            <li>Desktop provisioning and configuration</li>
+                            <li>Ticket handling and documentation</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Mission value</h4>
+                        <p>Prompt user issue resolution with a documented support trail.</p>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Typical deliverables</h4>
+                        <ul>
+                            <li>Resolution notes</li>
+                            <li>Support procedures</li>
+                            <li>User guides</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Technologies supported</h4>
+                        <p>Windows 10/11, remote support tooling, standard productivity applications</p>
+                    </div>
+                </div>
+
+                <div class="gov-cap-card gov-svc-card">
+                    <div class="icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>10. Professional IT Training <span class="gov-badge-verified">Verified</span></h3>
+                    <div class="gov-svc-block">
+                        <h4>Technical capabilities</h4>
+                        <ul>
+                            <li>Instructor-led IT skills training</li>
+                            <li>Microsoft Office and productivity training</li>
+                            <li>IT fundamentals and certification-prep courses</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Mission value</h4>
+                        <p>Workforce upskilling delivered through the DigiTech Academy catalog.</p>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Typical deliverables</h4>
+                        <ul>
+                            <li>Course materials</li>
+                            <li>Training sessions</li>
+                            <li>Completion records</li>
+                        </ul>
+                    </div>
+                    <div class="gov-svc-block">
+                        <h4>Technologies supported</h4>
+                        <p>DigiTech Academy platform, Microsoft Office applications</p>
+                    </div>
+                </div>
+
             </div>
+
+            <p class="gov-scope-note"><i class="fas fa-info-circle"></i> Verified capabilities reflect the founder's documented professional experience and the company's published service offerings. DigiTechGlobals is building its own contract history; delivery references are assembled per engagement. Developing services are scoped with explicit assumptions before any commitment.</p>
 
             <!-- Agree on Deliverables -->
             <div class="gov-deliver">
@@ -155,13 +455,14 @@
                 <h3>Capability Statement</h3>
                 <p>Request a summary of our services and founder qualifications.</p>
                 <div class="gov-hero-cta">
-                    <a href="contracting-inquiry.html" class="btn btn-primary"><i class="fas fa-file-alt"></i> Request Capability Statement</a>
+                    <a href="docs/DigiTechGlobals-Capability-Statement.pdf" download class="btn btn-primary"><i class="fas fa-file-download"></i> Download Capability Statement</a>
                     <a href="contracting-inquiry.html" class="btn btn-outline"><i class="fas fa-comments"></i> Discuss Your Requirements</a>
                 </div>
             </div>
         </div>
     </section>
 
+    </main>
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -181,8 +482,11 @@
                     <h4>Government</h4>
                     <ul>
                         <li><a href="index.html">Overview</a></li>
+                        <li><a href="contracting-profile.html">Contracting Profile</a></li>
                         <li><a href="capabilities.html">Capabilities</a></li>
+                        <li><a href="security-compliance.html">Security &amp; Compliance</a></li>
                         <li><a href="founder-experience.html">Founder Experience</a></li>
+                        <li><a href="capability-statement.html">Capability Statement</a></li>
                         <li><a href="contracting-inquiry.html">Contracting Inquiry</a></li>
                     </ul>
                 </div>
@@ -196,12 +500,13 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 DigiTech Globals. All Rights Reserved. | Designed by <strong>Fedelis Andonganyung</strong></p>
+                <p>&copy; 2025 DigiTechGlobals. All Rights Reserved. | Designed by <strong>Fedelis Andonganyung</strong></p>
             </div>
         </div>
     </footer>
 
-    <a href="#" class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+    <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
     <script src="../js/main.js"></script>
 </body>
 </html>
+

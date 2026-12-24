@@ -26,7 +26,7 @@
     bar.innerHTML =
         '<div class="dg-brand-inner">' +
         '<a href="' + root + 'index.html" class="dg-brand" aria-label="DigiTechGlobals home">' +
-        '<img src="' + root + 'images/dg-logo.png" alt="DigiTechGlobals logo">' +
+        '<img src="' + root + 'images/dg-logo-128.png" alt="DigiTechGlobals logo">' +
         '<span class="dg-brand-text">' +
         '<span class="dg-brand-name">DigiTech<strong>Globals</strong></span>' +
         '<span class="dg-brand-tagline">Engineering the Future of IT</span>' +
@@ -44,3 +44,4 @@
     }
     mount();
 })();
+

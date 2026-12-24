@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Payment | DigiTech Academy</title>
+    <meta name=\"description\" content=\"Secure payment for DigiTech Academy courses and subscriptions.">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
@@ -147,7 +148,7 @@
                 }
                 
             } else if (paymentMethod === 'paypal') {
-                alert('PayPal payment option is coming soon.\n\nFor now, please contact:\nbilling@digitechglobals.com\n\nCourse: ' + courseId + '\nAmount: $' + amount);
+                alert('PayPal payment option is coming soon.\n\nFor now, please contact:\billing@digitechglobals.com\n\nCourse: ' + courseId + '\nAmount: $' + amount);
                 btn.disabled = false;
                 btn.innerHTML = '<i class="fas fa-lock"></i> Complete Payment';
                 
