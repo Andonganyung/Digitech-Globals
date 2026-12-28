@@ -10,7 +10,7 @@ window.DG_STAFF = {
         name: "Fedelis Andonganyung",
         title: "Founder & Chief Executive Officer (CEO)",
         department: "IT Systems Engineering",
-        photo: "", // images/team/fedelis-andonganyung.webp when supplied
+        photo: "fedelis-andonganyung.webp",
         email: "info@digitechglobals.com",
         emailVerified: true,
         phone: "+1 (240) 791-3784",
