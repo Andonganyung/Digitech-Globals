@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Our Founder | DigiTechGlobals</title>
-    <meta name="description" content="Meet the talented team behind DigiTechGlobals - IT professionals dedicated to delivering excellence.">
+    <title>Meet the Team | DigiTechGlobals</title>
+    <meta name="description" content="Meet the DigiTechGlobals team - IT, cybersecurity, infrastructure, occupational health and HR professionals supporting our clients and organization.">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌐</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -103,6 +103,45 @@
             bottom: 0; left: 0; right: 0;
             height: 100px;
             background: linear-gradient(to top, var(--dark-card), transparent);
+        }
+        /* Neutral photo placeholder: swap in a real <img> or add a background-image
+           using the filename in the data-photo attribute when official photos arrive. */
+        .team-photo-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--text-muted);
+            background: linear-gradient(145deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02)), var(--dark-card);
+        }
+        .department-tag {
+            display: block;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            letter-spacing: 0.5px;
+            margin: -8px 0 15px;
+        }
+        .credential-progress {
+            list-style: none;
+            margin: 0 0 18px;
+            padding: 0;
+        }
+        .credential-progress li {
+            color: var(--text-muted);
+            font-size: 0.78rem;
+            font-style: italic;
+        }
+        .credential-progress li::before {
+            content: '\f252';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            margin-right: 6px;
+            color: var(--accent);
+            font-style: normal;
         }
 
         .team-card-content {
@@ -272,8 +311,8 @@
     <!-- Hero Section -->
     <section class="team-hero">
         <div class="container">
-            <h1>Meet Our <span>Founder</span></h1>
-            <p>Founder-led technology delivery at DigiTechGlobals</p>
+            <h1>Meet Our <span>Team</span></h1>
+            <p>The professionals behind DigiTechGlobals</p>
         </div>
     </section>
 
@@ -281,19 +320,20 @@
     <section class="team-section">
         <div class="container">
             <div class="team-intro">
-                <h2>Founder-Led <span class="text-accent">Expertise</span></h2>
-                <p>DigiTechGlobals is a founder-led company. The experience described here is the founder's professional IT experience, which includes work performed for other employers. DigiTechGlobals is building its own company contract history. As we grow, this page will introduce additional verified team members.</p>
+                <h2>Our <span class="text-accent">People</span></h2>
+                <p>DigiTechGlobals is a founder-led company supported by a growing team across IT engineering, cybersecurity, occupational health and wellness, human resources and corporate events. The profiles below reflect each member's verified role and qualifications. Individual certifications do not represent corporate certifications, and prior work performed by the founder's previous employers is not claimed as DigiTechGlobals corporate experience.</p>
             </div>
 
             <div class="team-grid">
                 <!-- Founder - Fedelis Andonganyung -->
                 <div class="team-card">
                     <div class="team-card-image">
-                        <img src="images/dg-logo.png" alt="DigiTechGlobals" loading="lazy" decoding="async">
+                        <div class="team-photo-placeholder" data-photo="fedelis-andonganyung.jpg" role="img" aria-label="Photograph of Fedelis Andonganyung (placeholder)">FA</div>
                     </div>
                     <div class="team-card-content">
                         <h3>Fedelis Andonganyung</h3>
                         <span class="role">Founder | IT Systems Engineer</span>
+                        <span class="department-tag">IT Systems Engineering</span>
                         <p>Founder of DigiTechGlobals with more than 14 years of professional IT experience supporting enterprise technology environments, gained through roles with other employers. Focus areas include Microsoft 365, Windows Server, identity and access management, and IT support.</p>
                         <div class="team-credentials">
                             <span class="credential-tag">Microsoft 365</span>
@@ -301,6 +341,123 @@
                             <span class="credential-tag">Identity &amp; Access</span>
                             <span class="credential-tag">IT Support</span>
                         </div>
+                        <div class="team-social">
+                            <a href="mailto:info@digitechglobals.com"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Landric A. -->
+                <div class="team-card">
+                    <div class="team-card-image">
+                        <div class="team-photo-placeholder" data-photo="landric-a.jpg" role="img" aria-label="Photograph of Landric A. (placeholder)">LA</div>
+                    </div>
+                    <div class="team-card-content">
+                        <h3>Landric A.</h3>
+                        <span class="role">Head of Cybersecurity</span>
+                        <span class="department-tag">Cybersecurity</span>
+                        <p>Leads cybersecurity initiatives, supporting security operations, threat detection, risk management and the protection of enterprise IT infrastructure. Committed to strengthening organizational security practices and advancing cybersecurity capabilities.</p>
+                        <div class="team-credentials">
+                            <span class="credential-tag">CompTIA Security+</span>
+                        </div>
+                        <ul class="credential-progress">
+                            <li>Additional cybersecurity certifications in progress</li>
+                        </ul>
+                        <div class="team-social">
+                            <a href="mailto:info@digitechglobals.com"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Abilandou Elvis -->
+                <div class="team-card">
+                    <div class="team-card-image">
+                        <div class="team-photo-placeholder" data-photo="abilandou-elvis.jpg" role="img" aria-label="Photograph of Abilandou Elvis (placeholder)">AE</div>
+                    </div>
+                    <div class="team-card-content">
+                        <h3>Abilandou Elvis</h3>
+                        <span class="role">Senior Technical Engineer</span>
+                        <span class="department-tag">IT Infrastructure &amp; Engineering</span>
+                        <p>Supports enterprise IT infrastructure, technical troubleshooting, systems administration, endpoint management and network operations. Contributes to the delivery of reliable technology solutions and technical support services.</p>
+                        <div class="team-credentials">
+                            <span class="credential-tag">CompTIA A+</span>
+                            <span class="credential-tag">CompTIA Network+</span>
+                        </div>
+                        <ul class="credential-progress">
+                            <li>AWS certifications in progress</li>
+                            <li>Microsoft certifications in progress</li>
+                        </ul>
+                        <div class="team-social">
+                            <a href="mailto:info@digitechglobals.com"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Delphine Anondou -->
+                <div class="team-card">
+                    <div class="team-card-image">
+                        <div class="team-photo-placeholder" data-photo="delphine-anondou.jpg" role="img" aria-label="Photograph of Delphine Anondou (placeholder)">DA</div>
+                    </div>
+                    <div class="team-card-content">
+                        <h3>Delphine Anondou</h3>
+                        <span class="role">Occupational Health and Safety Manager</span>
+                        <span class="department-tag">Occupational Health &amp; Safety</span>
+                        <p>Supports occupational health, workplace safety, employee health awareness and organizational well-being initiatives. Brings a healthcare background to promoting a safe and healthy working environment.</p>
+                        <div class="team-credentials">
+                            <span class="credential-tag">Registered Nurse (RN)</span>
+                            <span class="credential-tag">Licensed healthcare professional</span>
+                        </div>
+                        <ul class="credential-progress">
+                            <li>Advanced healthcare degree in progress</li>
+                        </ul>
+                        <div class="team-social">
+                            <a href="mailto:info@digitechglobals.com"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gwendoline Andong -->
+                <div class="team-card">
+                    <div class="team-card-image">
+                        <div class="team-photo-placeholder" data-photo="gwendoline-andong.jpg" role="img" aria-label="Photograph of Gwendoline Andong (placeholder)">GA</div>
+                    </div>
+                    <div class="team-card-content">
+                        <h3>Gwendoline Andong</h3>
+                        <span class="role">Interim Human Resources Manager</span>
+                        <span class="department-tag">Human Resources</span>
+                        <p>Supports human resources administration, employee relations, recruitment coordination, workforce development and organizational policies. Contributes to maintaining a professional, inclusive and productive workplace.</p>
+                        <div class="team-social">
+                            <a href="mailto:info@digitechglobals.com"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Constance Ebenguei A. -->
+                <div class="team-card">
+                    <div class="team-card-image">
+                        <div class="team-photo-placeholder" data-photo="constance-ebenguei-a.jpg" role="img" aria-label="Photograph of Constance Ebenguei A. (placeholder)">CE</div>
+                    </div>
+                    <div class="team-card-content">
+                        <h3>Constance Ebenguei A.</h3>
+                        <span class="role">Director of Occupational Health and Wellness</span>
+                        <span class="department-tag">Occupational Health &amp; Wellness</span>
+                        <p>Provides strategic leadership for occupational health and employee wellness initiatives, supporting workplace well-being, health awareness and organizational wellness programs.</p>
+                        <div class="team-social">
+                            <a href="mailto:info@digitechglobals.com"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Loveta Azock Atah -->
+                <div class="team-card">
+                    <div class="team-card-image">
+                        <div class="team-photo-placeholder" data-photo="loveta-azock-atah.jpg" role="img" aria-label="Photograph of Loveta Azock Atah (placeholder)">LA</div>
+                    </div>
+                    <div class="team-card-content">
+                        <h3>Loveta Azock Atah</h3>
+                        <span class="role">Event Planning Officer</span>
+                        <span class="department-tag">Corporate Events</span>
+                        <p>Supports the planning, organization and coordination of corporate events, professional engagements, workshops, conferences and organizational activities.</p>
                         <div class="team-social">
                             <a href="mailto:info@digitechglobals.com"><i class="fas fa-envelope"></i></a>
                         </div>
