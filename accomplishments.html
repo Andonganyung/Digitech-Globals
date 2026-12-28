@@ -84,7 +84,7 @@
 
         .team-card-image {
             position: relative;
-            height: 320px;
+            aspect-ratio: 4 / 5;
             overflow: hidden;
         }
         .team-card-image img {
@@ -157,6 +157,36 @@
             border-radius: 20px;
             font-size: 0.7rem;
             font-weight: 500;
+        }
+        .team-contact {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-bottom: 18px;
+            padding-top: 14px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+        .contact-icon {
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255,255,255,0.05);
+            border-radius: 50%;
+            color: var(--white);
+            transition: all 0.3s ease;
+        }
+        .contact-icon:hover { background: var(--accent); color: var(--dark); }
+        .contact-ext, .contact-office {
+            color: var(--text-muted);
+            font-size: 0.75rem;
+        }
+        .contact-btn {
+            padding: 8px 18px;
+            font-size: 0.8rem;
         }
 
         .team-card-content {
@@ -235,7 +265,6 @@
             .team-intro h2 { font-size: 1.5rem; }
             .team-intro p { font-size: 1rem; }
             .team-grid { grid-template-columns: 1fr; gap: 25px; max-width: 400px; margin: 0 auto; }
-            .team-card-image { height: 280px; }
             .team-card-content { padding: 20px 25px 25px; }
             .team-card-content h3 { font-size: 1.2rem; }
             .team-card-content .role { font-size: 0.85rem; }
@@ -249,7 +278,6 @@
             .team-hero h1 { font-size: 1.5rem; }
             .team-section { padding: 40px 0; }
             .team-grid { max-width: 100%; }
-            .team-card-image { height: 250px; }
             .team-card-content { padding: 18px 20px 22px; }
         }
     </style>
@@ -370,7 +398,7 @@
                 </div>
 
                 <!-- Landric A. -->
-                <div class="team-card">
+                <div class="team-card" data-staff="landric-a">
                     <div class="team-card-image">
                         <div class="team-photo-placeholder" data-photo="landric-a.jpg" role="img" aria-label="Photograph of Landric A. (placeholder)">LA</div>
                     </div>
@@ -403,7 +431,7 @@
                 </div>
 
                 <!-- Abilandou Elvis -->
-                <div class="team-card">
+                <div class="team-card" data-staff="abilandou-elvis">
                     <div class="team-card-image">
                         <div class="team-photo-placeholder" data-photo="abilandou-elvis.jpg" role="img" aria-label="Photograph of Abilandou Elvis (placeholder)">AE</div>
                     </div>
@@ -427,7 +455,7 @@
                 </div>
 
                 <!-- Delphine Anondou -->
-                <div class="team-card">
+                <div class="team-card" data-staff="delphine-anondou">
                     <div class="team-card-image">
                         <div class="team-photo-placeholder" data-photo="delphine-anondou.jpg" role="img" aria-label="Photograph of Delphine Anondou (placeholder)">DA</div>
                     </div>
@@ -450,7 +478,7 @@
                 </div>
 
                 <!-- Gwendoline Andong -->
-                <div class="team-card">
+                <div class="team-card" data-staff="gwendoline-andong">
                     <div class="team-card-image">
                         <div class="team-photo-placeholder" data-photo="gwendoline-andong.jpg" role="img" aria-label="Photograph of Gwendoline Andong (placeholder)">GA</div>
                     </div>
@@ -484,7 +512,7 @@
                 </div>
 
                 <!-- Constance Ebenguei A. -->
-                <div class="team-card">
+                <div class="team-card" data-staff="constance-ebenguei-a">
                     <div class="team-card-image">
                         <div class="team-photo-placeholder" data-photo="constance-ebenguei-a.jpg" role="img" aria-label="Photograph of Constance Ebenguei A. (placeholder)">CE</div>
                     </div>
@@ -500,7 +528,7 @@
                 </div>
 
                 <!-- Loveta Azock Atah -->
-                <div class="team-card">
+                <div class="team-card" data-staff="loveta-azock-atah">
                     <div class="team-card-image">
                         <div class="team-photo-placeholder" data-photo="loveta-azock-atah.jpg" role="img" aria-label="Photograph of Loveta Azock Atah (placeholder)">LA</div>
                     </div>
@@ -560,6 +588,7 @@
 
     <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
     <script src="js/main.js"></script>
+    <script src="js/staff-profiles.js"></script>
     
     <!-- Tidio Chatbot -->
     <script src="https://code.tidio.co/nkfknphgamsw0fusqmoaxjx3nkdd9f2x.js" async></script>
