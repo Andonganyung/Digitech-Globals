@@ -132,10 +132,15 @@ window.DG_GENERAL_EMAIL = "info@digitechglobals.com";
                 placeholder.style.display = "none";
             }
 
-            // Contact row: unverified departmental emails route to the general inbox.
+            // Contact row: envelope and Contact button use the member's
+            // departmental (tentative) work email per owner instruction.
             var content = card.querySelector(".team-card-content");
             if (!content) { return; }
-            var mailTo = s.emailVerified && s.email ? s.email : window.DG_GENERAL_EMAIL;
+            var mailTo = s.email || window.DG_GENERAL_EMAIL;
+            // Remove the generic centered envelope (team-social) on member cards;
+            // the contact row's departmental envelope replaces it.
+            var social = card.querySelector(".team-social");
+            if (social) { social.remove(); }
             var contact = document.createElement("div");
             contact.className = "team-contact";
             var html = '<a class="contact-icon" href="mailto:' + mailTo + '" aria-label="Email ' + s.name + '"><i class="fas fa-envelope"></i></a>' +
@@ -145,9 +150,7 @@ window.DG_GENERAL_EMAIL = "info@digitechglobals.com";
             if (s.office) { html += '<span class="contact-office">' + s.office + '</span>'; }
             html += '<a class="btn btn-sm contact-btn" href="mailto:' + mailTo + '"><i class="fas fa-comments"></i> Contact</a>';
             contact.innerHTML = html;
-            var social = card.querySelector(".team-social");
-            if (social) { social.parentNode.insertBefore(contact, social); }
-            else { content.appendChild(contact); }
+            content.appendChild(contact);
         });
     });
 })();
