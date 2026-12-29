@@ -84,39 +84,34 @@
 
         .team-card-image {
             position: relative;
-            aspect-ratio: 4 / 5;
-            overflow: hidden;
-        }
-        .team-card-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: top center;
-            transition: transform 0.5s ease;
-        }
-        .team-card:hover .team-card-image img {
-            transform: scale(1.05);
-        }
-        .team-card-image::after {
-            content: '';
-            position: absolute;
-            bottom: 0; left: 0; right: 0;
-            height: 100px;
-            background: linear-gradient(to top, var(--dark-card), transparent);
-        }
-        /* Neutral photo placeholder: swap in a real <img> or add a background-image
-           using the filename in the data-photo attribute when official photos arrive. */
-        .team-photo-placeholder {
-            width: 100%;
-            height: 100%;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 3rem;
+            padding: 32px 30px 0;
+        }
+        .team-card-image img {
+            width: 110px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 2px solid rgba(245, 158, 11, 0.35);
+        }
+        .team-card-image::after { content: none; }
+        /* Neutral photo placeholder: swap in a real <img> or add a background-image
+           using the filename in the data-photo attribute when official photos arrive. */
+        .team-photo-placeholder {
+            width: 110px;
+            height: 140px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
             font-weight: 700;
             letter-spacing: 2px;
             color: var(--text-muted);
-            background: linear-gradient(145deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02)), var(--dark-card);
+            background: rgba(255,255,255,0.05);
+            border: 2px solid rgba(245, 158, 11, 0.35);
+            border-radius: 10px;
         }
         .department-tag {
             display: block;
