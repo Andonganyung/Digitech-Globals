@@ -2006,7 +2006,7 @@ img {
 
 /* Navbar Scrolled State - Enhanced shadow and background */
 .navbar.scrolled {
-    background: rgba(10, 37, 64, 0.98);
+    background: var(--dark);
     box-shadow: 0 5px 30px rgba(0, 0, 0, 0.5);
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
